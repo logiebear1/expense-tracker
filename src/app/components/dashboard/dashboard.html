@@ -1,0 +1,49 @@
+<h2 class="text-center mb-4">Dashboard</h2>
+
+<div class="row g-3">
+
+  <div class="col-md-6">
+    <div class="card text-center border-primary">
+      <div class="card-body">
+        <h5 class="card-title">Total Expenses</h5>
+        <p class="card-text text-primary fs-4">
+          {{ service.totalExpense() | currency }}
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-6">
+    <div class="card text-center border-success">
+      <div class="card-body">
+        <h5 class="card-title">Number of Expenses</h5>
+        <p class="card-text text-success fs-4">
+          {{ service.transactionCount() }}
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-6">
+    <div class="card text-center border-warning">
+      <div class="card-body">
+        <h5 class="card-title">Highest Expense</h5>
+        <p class="card-text text-warning fs-4">
+          {{ service.highestExpense() | currency }}
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-6">
+    <div class="card text-center border-info">
+      <div class="card-body">
+        <h5 class="card-title">Average Expense per Transaction</h5>
+        <p class="card-text text-info fs-4">
+          {{ service.averageExpense() | currency }}
+        </p>
+      </div>
+    </div>
+  </div>
+
+</div>

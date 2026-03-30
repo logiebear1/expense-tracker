@@ -1,0 +1,13 @@
+<h2 class="mb-4">All Expenses</h2>
+
+@if (service.expenses().length === 0) {
+<div class="alert alert-info">
+  No expenses yet.
+  <a routerLink="/add">Click here to add one!</a>
+</div>
+}
+
+@for (expense of service.expenses(); track expense.id) {
+<app-expense-item [expense]="expense"
+                  (deleteExpense)="onDelete($event)" />
+}
